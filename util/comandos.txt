@@ -1,0 +1,16 @@
+CRIAR UMA PASTA PARA O PROJETO E RODAR NO CMD
+
+#INICIA A COMPOSER:
+    composer init
+
+#PREENCHER OS DADOS SOLICITADOS
+
+#ALTERAR O ARQUIVO COMPOSER PARA:
+        "psr-4": {
+            "App\\": "app/"
+        }
+
+#CRIAR UMA PASTA PUBLIC COM UM index.php DENTRO
+
+#INICIAR O SERVIDOR NO PHP
+    php -S localhost:8000 -t public
