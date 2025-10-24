@@ -14,3 +14,9 @@ CRIAR UMA PASTA PARA O PROJETO E RODAR NO CMD
 
 #INICIAR O SERVIDOR NO PHP
     php -S localhost:8000 -t public
+
+#QUANDO ABRE O PROJETO EM UM NOVO PUBLIC    
+    composer install
+
+#SE DER ERRO DE ROTA (484)
+    composer dump-autoload

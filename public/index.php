@@ -1,16 +1,11 @@
-<!doctype html>
-<html lang="PT-BR">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Bebidas LTDA</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<?php
+// importa o autoload do Composer para carregar as notas
+require __DIR__. '/../vendor/autoload.php';
 
-    <link rel="stylesheet" href="/css/style.css">
-  </head>
-  <body>
-    <h1>Hello, world!</h1>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script src="/js/script.js"></script>
-</body>
-</html>
+//obtem a URL do navegador
+$url = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
+
+if ($url == "/"){
+    require __DIR__. '/../app/Views/home.php';
+}
+?>
